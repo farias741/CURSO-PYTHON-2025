@@ -2,9 +2,10 @@
 
 
 nome = input("Digite seu nome completo: ")
+nome = nome.lower()
 
-if "Calvo" in nome: 
-    print("Você pertence a família Calvo")
+if 'calvo' in nome: 
+    print("Essa pessoa é Calvo!")
 
 else:
-    print("Não pertece a família Calvo")
+    print("Essa pessoa não é Calvo!")
